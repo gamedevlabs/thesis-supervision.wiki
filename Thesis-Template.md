@@ -1,0 +1,3 @@
+If you are using windows and want to edit your latex document locally, follow these steps:
+1. All the steps in the following link: [Setup](https://mjcb.ca/blog/2020/01/23/visual-studio-code-with-latex/)
+2. ...

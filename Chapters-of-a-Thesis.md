@@ -8,7 +8,7 @@ This part is a bit free. The structure mostly depends on the type of research, b
 
 ## Methodology
 
-# Results & Evaluation
+## Results & Evaluation
 Also depends on your research. 
 
 # Discussion

@@ -15,14 +15,14 @@ Also watch: [How to give a great research talk]. It tells you everything about h
 
 # Bachelor's Thesis
 - 15 min presentation
-- 5-10 min questions
+- ~10 min questions
 
 # Guided Research
 - 15 min presentation
-- 5-10 min questions
+- ~10 min questions
 
 # Master's Thesis
 - 20 min presentation
-- 10 min questions
+- ~10 min questions
 
 [How to give a great research talk]: https://www.youtube.com/watch?v=sT_-owjKIbA

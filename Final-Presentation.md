@@ -1,7 +1,12 @@
 Here you can see important information about your final presentation.
 
 # What should it include
-Motivation, Methods, Results, Discussion, Related Work (but ideally woven into the presentation), Conclusion
+- Motivation
+- Methods
+- Results
+- Discussion
+- Related Work (but ideally woven into the presentation)
+- Conclusion
 Also watch: [How to give a great research talk]. It tells you everything about how to structure a research talk that I would tell you too.
 
 # Bachelor's Thesis

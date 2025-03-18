@@ -13,15 +13,18 @@ Focus on selling the _idea_ of your research. If people want more detail, they c
 
 Also watch: [How to give a great research talk]. It tells you everything about how to structure a research talk that I would tell you too.
 
-# Bachelor's Thesis
+# Modalities
+Each student gets a fixed time to present and afterwards, there is some time allocated for questions from the audience. Make sure you finish on time, since for the final presentation it is very strict!
+
+## Bachelor's Thesis
 - 15 min presentation
 - ~10 min questions
 
-# Guided Research
+## Guided Research
 - 15 min presentation
 - ~10 min questions
 
-# Master's Thesis
+## Master's Thesis
 - 20 min presentation
 - ~10 min questions
 

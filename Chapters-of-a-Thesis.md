@@ -2,6 +2,12 @@
 
 # Introduction
 
+Badges for the introduction:
+- contains motivation
+- contains problem statement
+- contains contributions
+- is at most 10% of the document
+
 # Your Research
 This part is a bit free. The structure mostly depends on the type of research, but there are commonalities. You typically describe your approach in detail and give relevant background information
 ## (Optionally, if relevant) Background 

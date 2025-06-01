@@ -28,5 +28,10 @@ Situate and compare your own research and findings with works of others. Here, y
 # Conclusion
 
 # References
+scored on
+- recency
+- closeness
+- peer reviewed
+- high tier conference
 
 # Ludography (optionally)

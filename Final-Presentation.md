@@ -15,13 +15,16 @@ Also watch: [How to give a great research talk]. It tells you everything about h
 
 # Tips & Tricks
 - You don't have much time to present 6 months of work, so it's better to pick 1–2 aspects of your work and explore them in depth, rather than just touching on everything superficially.
-- The same applies in a different context: Since you can't show everything, show the good sides and what makes your work great.
-- But: be prepared for the other parts of your work in case questions come up, for example.
-- Use **very little** text, lots of images/diagrams/visuals/etc. so that people actually listen to your presentation instead of just reading
-- A rough rule of thumb for text: max 3–5 bullet points with 3–5 words per slide. You can talk about additional details even if they are not specifically on the slides!
+  - The same applies in a different context: Since you can't show everything, show the good sides and what makes your work great. But: Be prepared for all parts of your work in case questions come up, for example.
+  - That being said: It is always important to acknowledge and discuss limitations, they just don't have to be the focus.
+- Use **very little** text, lots of images/diagrams/visuals/etc. 
+  - That way people can actually _listen_ to your presentation instead of just reading
+  - A rough rule of thumb: max 3–5 bullet points with 3–5 words per slide (and extended with figures)
+  - You can talk about additional details even if they are not specifically on the slides!
 
-As a bonus, you can prepare “bonus slides” that cover topics you think might come up as questions.
-The goal should be: make someone excited about your research so they read your paper (thesis).
+As a bonus, you can prepare “bonus slides” that cover topics you think might come up as questions. 
+
+The goal should be: Make someone excited about your research so they read your paper/thesis :D
 
 # Modalities
 Each student gets a fixed time to present and afterwards, there is some time allocated for questions from the audience. Make sure you finish on time, since for the final presentation it is very strict!

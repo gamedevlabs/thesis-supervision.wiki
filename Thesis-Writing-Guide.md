@@ -16,7 +16,7 @@ The goal of the abstract is to give a short and complete summary of your researc
 - **Results:** What have you found?
 - **Implications:** What are the implications and your conclusions?
 
-The parts should be roughly equally distributed, consist of 1-2 sentences, and follow the same order most of the time.
+Results and Implications are especially important, and is what most people miss (even actual researchers!). Think of it as "spoilers" for your research. The parts should be roughly equally distributed, consist of 1-2 sentences, and follow the same order most of the time.
 
 ### Example from the SPARC paper
 - **Motivation:** Pink

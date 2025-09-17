@@ -20,6 +20,7 @@ Results and Implications are especially important, and is what most people miss 
 
 ### Example from the SPARC paper
 <img width="726" height="282" alt="grafik" src="https://github.com/user-attachments/assets/62844784-ed60-42d1-93c7-1a9e370e2ced" />
+
 - **Motivation:** Pink
 - **Objective/Problem Statement:** Yellow
 - **Approach:** Blue

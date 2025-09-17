@@ -28,7 +28,7 @@ Results and Implications are especially important, and is what most people miss 
 - **Implications:** Red
 
 ### Structured Abstract
-To avoid making mistakes and make it clear for the reader, you can use a _structured abstract_. In a structured abstract, you prefix each section with their respective point:
+To avoid making mistakes and make it clear for the reader, you can use a _structured abstract_. In a structured abstract, you prefix each section with their respective category:
 
 "**Motivation**: Recent research has demonstrated that large language models (LLMs) can support experts across various domains, including game design. **Objective**: In this study, we examine the utility of medium-sized LLMs..."
 

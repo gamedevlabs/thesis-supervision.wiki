@@ -19,12 +19,12 @@ The goal of the abstract is to give a short and complete summary of your researc
 Results and Implications are especially important, and is what most people miss (even actual researchers!). Think of it as "spoilers" for your research. The parts should be roughly equally distributed, consist of 1-2 sentences, and follow the same order most of the time.
 
 ### Example from the SPARC paper
+<img width="726" height="282" alt="grafik" src="https://github.com/user-attachments/assets/62844784-ed60-42d1-93c7-1a9e370e2ced" />
 - **Motivation:** Pink
 - **Objective/Problem Statement:** Yellow
 - **Approach:** Blue
 - **Results:** Green
 - **Implications:** Red
-<img width="726" height="282" alt="grafik" src="https://github.com/user-attachments/assets/62844784-ed60-42d1-93c7-1a9e370e2ced" />
 
 ### Structured Abstract
 To avoid making mistakes and make it clear for the reader, you can use a _structured abstract_. In a structured abstract, you prefix each section with their respective point:

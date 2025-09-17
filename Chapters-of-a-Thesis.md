@@ -1,4 +1,45 @@
-# Abstract
+# START READING HERE
+This page explains how you should structure your thesis and is important in the sense that I will be evaluating your final thesis based on the criteria mentioned here, so you should pay close attention.
+
+For each relevant chapter, there is first a short explanation of the purpose of the section, and sometimes followed by an example that illustrates the concepts and further reading. At the end of each chapter, I summarize the important points as grading criteria that I consider when evaluating your thesis.
+
+The order of the chapters presented here is also the order of the chapters in your thesis in 99% of cases. If you feel like there is a good reason to change the order, discuss it with me first and explain why you think so. Otherwise, I advise you to stick to the following order, because it makes both our lives easier: You have a pretty well defined structure that works for most research topics and I know what to expect and can more easily evaluate based on that.
+
+That being said, let's get started :)
+
+## Abstract
+Every thesis, and every research paper, starts with an abstract. 
+The goal of the abstract is to give a short and complete summary of your research through the following points:
+- **Motivation:** Why did you study the problem?
+- **Objective/Problem Statement:** What problem are you trying to solve?
+- **Approach:** What have you done?
+- **Results:** What have you found?
+- **Implications:** What are the implications and your conclusions?
+
+The parts should be roughly equally distributed, consist of 1-2 sentences, and follow the same order most of the time.
+
+### Example from the SPARC paper
+- **Motivation:** Pink
+- **Objective/Problem Statement:** Yellow
+- **Approach:** Blue
+- **Results:** Green
+- **Implications:** Red
+<img width="726" height="282" alt="grafik" src="https://github.com/user-attachments/assets/62844784-ed60-42d1-93c7-1a9e370e2ced" />
+
+### Structured Abstract
+To avoid making mistakes and make it clear for the reader, you can use a _structured abstract_. In a structured abstract, you prefix each section with their respective point:
+
+"**Motivation**: Recent research has demonstrated that large language models (LLMs) can support experts across various domains, including game design. **Objective**: In this study, we examine the utility of medium-sized LLMs..."
+
+My advice for the thesis is to use a structured abstract. It's easiest for you since you have a given structure you just have to fill and I can just check whether the given points are complete.
+
+### Grading Criteria
+- The abstract contains the categories motivation, objective, approach, results and implications.
+- The categories are roughly equally distributed.
+- The categories are presented in a sensible order.
+- The length of the abstract is appropriate:
+  - It contains all relevant information (not too short)
+  - It does not contain any unnecessary information (not too long)
 
 # Introduction
 
@@ -35,3 +76,7 @@ scored on
 - high tier conference
 
 # Ludography (optionally)
+
+## General Guidelines (WIP)
+- Don't include unnecessary stuff
+- Include everything that you did that is of value

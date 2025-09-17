@@ -32,7 +32,7 @@ To avoid making mistakes and make it clear for the reader, you can use a _struct
 
 "**Motivation**: Recent research has demonstrated that large language models (LLMs) can support experts across various domains, including game design. **Objective**: In this study, we examine the utility of medium-sized LLMs..."
 
-My advice for the thesis is to use a structured abstract. It's easiest for you since you have a given structure you just have to fill and I can just check whether the given points are complete.
+My advice for the thesis is to use a structured abstract. It's easiest for you since you have a given structure you just have to fill and I can just check whether the given categories are complete.
 
 ### Abstract Badges
 - The abstract contains the categories motivation, objective, approach, results and implications.

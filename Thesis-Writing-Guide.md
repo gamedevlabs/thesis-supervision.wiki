@@ -33,7 +33,7 @@ To avoid making mistakes and make it clear for the reader, you can use a _struct
 
 My advice for the thesis is to use a structured abstract. It's easiest for you since you have a given structure you just have to fill and I can just check whether the given points are complete.
 
-### Absract Badges
+### Abstract Badges
 - The abstract contains the categories motivation, objective, approach, results and implications.
 - The categories are roughly equally distributed.
 - The categories are presented in a sensible order.

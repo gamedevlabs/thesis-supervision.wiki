@@ -42,6 +42,9 @@ My advice for the thesis is to use a structured abstract. It's easiest for you s
   - It contains all relevant information (not too short)
   - It does not contain any unnecessary information or goes too much into detail (not too long)
 
+# Insert
+The following sections are still a work in progress, but are going to be updated in the following weeks.
+
 # Introduction
 
 Badges for the introduction:

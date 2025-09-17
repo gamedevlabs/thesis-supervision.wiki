@@ -7,7 +7,7 @@ The order of the chapters presented here is also the order of the chapters in yo
 
 That being said, let's get started :)
 
-## Abstract
+# Abstract
 Every thesis, and every research paper, starts with an abstract. 
 The goal of the abstract is to give a short and complete summary of your research through the following points:
 - **Motivation:** Why did you study the problem?

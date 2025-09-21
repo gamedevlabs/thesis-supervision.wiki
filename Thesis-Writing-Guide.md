@@ -83,6 +83,8 @@ scored on
 
 # Ludography (optionally)
 
-## General Guidelines (WIP)
+## Things that will be added in the future (WIP)
 - Don't include unnecessary stuff
 - Include everything that you did that is of value
+- Always reference figures (and general figure rules, and their value)
+- Don't have header into header without a section in between

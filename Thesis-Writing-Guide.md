@@ -10,7 +10,7 @@ That being said, let's get started :)
 # Abstract
 Every thesis, and every research paper, starts with an abstract. 
 The goal of the abstract is to give a short and complete summary of your research through the following points:
-- **Motivation:** Why did you study the problem?
+- **Background/Motivation:** Why did you study the problem?
 - **Objective/Problem Statement:** What problem are you trying to solve?
 - **Approach:** What have you done?
 - **Results:** What have you found?
@@ -21,7 +21,7 @@ Results and Implications are especially important, and is what most people miss 
 ### Example from the SPARC paper
 <img width="726" height="282" alt="grafik" src="https://github.com/user-attachments/assets/62844784-ed60-42d1-93c7-1a9e370e2ced" />
 
-- **Motivation:** Pink
+- **Background:** Pink
 - **Objective/Problem Statement:** Yellow
 - **Approach:** Blue
 - **Results:** Green
@@ -30,7 +30,7 @@ Results and Implications are especially important, and is what most people miss 
 ### Structured Abstract
 To avoid making mistakes and make it clear for the reader, you can use a _structured abstract_. In a structured abstract, you prefix each section with their respective category:
 
-"**Motivation**: Recent research has demonstrated that large language models (LLMs) can support experts across various domains, including game design. **Objective**: In this study, we examine the utility of medium-sized LLMs..."
+"**Background**: Recent research has demonstrated that large language models (LLMs) can support experts across various domains, including game design. **Objective**: In this study, we examine the utility of medium-sized LLMs..."
 
 My advice for the thesis is to use a structured abstract. It's easiest for you since you have a given structure you just have to fill and I can just check whether the given categories are complete.
 

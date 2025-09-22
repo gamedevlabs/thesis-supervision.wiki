@@ -40,18 +40,17 @@ My advice for the thesis is to use a structured abstract. It's easiest for you s
 - The categories are presented in a sensible order.
 - The length of the abstract is appropriate:
   - It contains all relevant information (not too short)
-  - It does not contain any unnecessary information or goes too much into detail (not too long)
-
-# Insert
-The following sections are still a work in progress, but are going to be updated in the following weeks.
+  - It does not contain any unnecessary information or does not goe into too much detail (not too long)
 
 # Introduction
-
 Badges for the introduction:
 - contains motivation
 - contains problem statement
-- contains contributions
+- contains contributions (not a thesis structure!)
 - is at most 10% of the document
+
+# Insert
+The following sections are still a work in progress, but are going to be updated in the following weeks.
 
 # Background
 This is not "related work" :)

@@ -48,6 +48,8 @@ Badges for the introduction:
 - contains problem statement
 - contains contributions (not a thesis structure!)
 - is at most 10% of the document
+- a typical length is around 1-2 pages
+- tip: you can go back to your research proposal and update your introduction
 
 # Insert
 The following sections are still a work in progress, but are going to be updated in the following weeks.

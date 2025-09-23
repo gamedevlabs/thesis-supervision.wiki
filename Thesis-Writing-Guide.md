@@ -8,7 +8,7 @@ The order of the chapters presented here is also the order of the chapters in yo
 That being said, let's get started :)
 
 # Abstract
-Every thesis, and every research paper, starts with an abstract. 
+Every thesis, and every research paper, starts with an abstract. However, it is usually the last section you should write, since it summarizes everything.
 The goal of the abstract is to give a short and complete summary of your research through the following points:
 - **Background/Motivation:** Why did you study the problem?
 - **Objective/Problem Statement:** What problem are you trying to solve?

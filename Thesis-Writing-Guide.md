@@ -72,7 +72,22 @@ I also like to come up with a situation that the reader is sure to have experien
 
 
 ## Motivation
-Compared to the abstract, where the motivation only consists of a few sentences, the motivation in the introduction should be 1~2 complete paragraphs. You start by describing the general research context together with relevant theoretical background and state of the art. You do that so you can point out the relevance of your study and showcase some achievements of former studies on a higher level. The motivation ends with a gap in knowledge that motivates your problem statement directly. This part of the introduction is also a good point for your first references to support your points. The stronger the references, the stronger you can support your motivation. (Check out the reference guide or ask me for more info on what makes a strong reference) (Still WIP)
+Compared to the abstract, where the motivation only consists of a few sentences, the motivation in the introduction should be 1~2 complete paragraphs. You start by describing the general research context together with relevant theoretical background and state of the art.
+Then, you want to create a funnel from the general context to the problem statement. You can do that by pointing out the relevance of your study and showcase some achievements of former studies. The motivation ends with a gap in knowledge that motivates your problem statement directly. 
+
+Simply put: You start broad and get more specific with each sentence.
+
+This part of the introduction is also a good point for your first references to support your points. The stronger the references, the stronger you can support your motivation. (Check out the reference guide or ask me for more info on what makes a strong reference) (Still WIP)
+
+### Example from SPARC
+The example features the hook from earlier as blue. The broader research context starts green and slowly goes towards red as we get more specific and arrive at the problem.
+
+<img width="610" height="274" alt="image" src="https://github.com/user-attachments/assets/5a08fcd0-8312-4062-9c0a-b64d4542a450" />
+
+There are two things that you can notice here:
+- This example showcases why the hook is optional. The introduction would function the same way without the hook (aside from some minor rewriting), but I personally think it adds an important layer to the document.
+- While we try to create a funnel structure, the actual structure always depends on the problem! In this case, I tried to bring the two topics "conceptualization" and "LLMs as support tools" together by bridging the gap through game design documents. You could probably go the other direction as well. There are multiple solutions here!
+
 
 ## Badges for the introduction:
 - contains motivation

@@ -54,10 +54,15 @@ If you read carefully, you might notice the two points motivation and problem st
 ## Hook (Optional)
 Generally speaking, hooks are a story-telling technique to grab the consumer's attention, spark curiosity, and encourage them to keep reading, watching, listening, and so on. 
 With a hook, you are trying to create an emotional resonance to make the consumer care about the problem. 
+
 This can apply even for research papers or presentations!
 Since we are creating awesome research papers that other researchers should read, we should also make them excited about reading what is coming next.
 However, you have to be a bit careful not to go overboard with it, because we are still in a rather formal setting.
-Hooks can take many forms, such as starting with action, asking a thought-provoking question, using a shocking statement, or a captivating quote. Following up with the SPARC example:
+
+### Examples
+Hooks can take many forms, such as starting with action, asking a thought-provoking question, using a shocking statement, or a captivating quote. 
+
+Following up with the SPARC example:
 
 <img width="712" height="85" alt="image" src="https://github.com/user-attachments/assets/aacd50d1-3a59-4ed6-b187-f558de5a77ee" />
 

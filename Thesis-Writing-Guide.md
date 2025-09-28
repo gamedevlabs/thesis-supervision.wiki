@@ -118,15 +118,18 @@ After seeing this example, you might ask "Are the contributions just describing 
 2. In case of a paper, the structure is more or less always the same or very similar,
 3. Common sections, like Related Work or Conclusion, are not really contributions.
 
-If you have seen a paper that describes the WHOLE structure in the introduction of a paper, or even worse a thesis, it was simply a waste of space and time. Don't do it :) (If you look closer, I also skipping section 3, because I simply introduce the hardware used in that section)
+If you have seen a paper that describes the WHOLE structure in the introduction of a paper, or even worse a thesis, it was simply a waste of space and time. Don't do it :)
 
-## Badges for the introduction:
-- contains motivation
-- contains problem statement
-- contains contributions (not a thesis structure!)
-- is at most 10% of the document
-- a typical length is around 1-2 pages
-- tip: you can go back to your research proposal and update your introduction
+## Badges for the Introduction:
+- Contains Motivation
+  - Motivation utilizes a funnel structure
+- Contains Problem Statement
+- Contains Contributions
+- Is at most 10% of the document
+  - A typical length is around 1~2 pages
+
+## Tips
+- If you are writing your final thesis, you can have a look at your proposal and update the Introduction from there!
 
 # Insert
 The following sections are still a work in progress, but are going to be updated in the following weeks.

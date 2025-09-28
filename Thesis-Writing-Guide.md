@@ -16,7 +16,7 @@ The goal of the abstract is to give a short and complete summary of your researc
 - **Results:** What have you found?
 - **Implications:** What are the implications and your conclusions?
 
-Results and Implications are especially important, and is what most people miss (even actual researchers!). Think of it as "spoilers" for your research. The categories should be roughly equally distributed, consist of only a few sentences (1~3), and follow the same order most of the time.
+Results and Implications are especially important, and unfortunately, it is what most people miss (even many researchers!). Think of it as "spoilers" for your research. The categories should be roughly equally distributed, consist of only a few sentences (1~3), and follow the same order most of the time.
 
 ### Example from the SPARC paper
 <img width="726" height="282" alt="grafik" src="https://github.com/user-attachments/assets/62844784-ed60-42d1-93c7-1a9e370e2ced" />
@@ -40,10 +40,36 @@ My advice for the thesis is to use a structured abstract. It's easiest for you s
 - The categories are presented in a sensible order.
 - The length of the abstract is appropriate:
   - It contains all relevant information (not too short)
-  - It does not contain any unnecessary information or does not goe into too much detail (not too long)
+  - It does not contain any unnecessary information or does not go into too much detail (not too long)
 
 # Introduction
-Badges for the introduction:
+Now unto the introduction. Just like the abstract, this section is mandatory for every paper and thesis. There are a few approaches to structure the introduction, but I am going to teach you my favorite one, since it's easy to understand and straight to the point:
+- **Hook (Optional)**: What makes the problem exciting?
+- **Motivation:** Why did you study the problem?
+- **Problem Statement:** What problem are you trying to solve?
+- **Contributions** How are you contributing to solving this problem?
+
+If you read carefully, you might notice the two points motivation and problem statement are the same as the abstract, and you are right! They are similar, because the abstract summarizes your whole research, and these two points are very important in general. However, these points have a slightly different function in the introduction, which is described in the following.
+
+## Hook (Optional)
+Generally speaking, hooks are a story-telling technique to grab the consumer's attention, spark curiosity, and encourage them to keep reading, watching, listening, and so on. 
+With a hook, you are trying to create an emotional resonance to make the consumer care about the problem. 
+This can apply even for research papers or presentations!
+Since we are creating awesome research papers that other researchers should read, we should also make them excited about reading what is coming next.
+However, you have to be a bit careful not to go overboard with it, because we are still in a rather formal setting.
+Hooks can take many forms, such as starting with action, asking a thought-provoking question, using a shocking statement, or a captivating quote. Following up with the SPARC example:
+
+<img width="712" height="85" alt="image" src="https://github.com/user-attachments/assets/aacd50d1-3a59-4ed6-b187-f558de5a77ee" />
+
+I also like to come up with a situation that the reader is sure to have experienced themselves at some point, instantly creating the emotional connection:
+
+<img width="360" height="134" alt="image" src="https://github.com/user-attachments/assets/ae708f7b-dfd5-4000-ba5d-3144768966fe" />
+
+
+## Motivation
+Compared to the abstract, where the motivation only consists of a few sentences, the motivation in the introduction should be 1~2 complete paragraphs. You start by describing the general research context together with relevant theoretical background and state of the art. You do that so you can point out the relevance of your study and showcase some achievements of former studies on a higher level. The motivation ends with a gap in knowledge that motivates your problem statement directly. This part of the introduction is also a good point for your first references to support your points. The stronger the references, the stronger you can support your motivation. (Check out the reference guide or ask me for more info on what makes a strong reference) (Still WIP)
+
+## Badges for the introduction:
 - contains motivation
 - contains problem statement
 - contains contributions (not a thesis structure!)
@@ -87,8 +113,6 @@ scored on
 - closeness
 - peer reviewed
 - high tier conference
-
-# Ludography (optionally)
 
 ## Things that will be added in the future (WIP)
 - Don't include unnecessary stuff

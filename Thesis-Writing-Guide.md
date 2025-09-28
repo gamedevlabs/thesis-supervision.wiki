@@ -88,6 +88,37 @@ There are two things that you can notice here:
 - This example showcases why the hook is optional. The introduction would function the same way without the hook (aside from some minor rewriting), but I personally think it adds an important layer to the document.
 - While we try to create a funnel structure, the actual structure always depends on the problem! In this case, I tried to bring the two topics "conceptualization" and "LLMs as support tools" together by bridging the gap through game design documents. You could probably go the other direction as well. There are multiple solutions here!
 
+## Problem Statement 
+After the motivation, where you focus on describing how you arrived at the (more general) problem, here you define the actual problem statement as exactly as you can. 
+This can be in form of research questions that your paper or thesis wants to answer.
+For computer science heavy topics, I prefer a problem statement, since the "gap in knowledge" is actually more of a "gap in functionality", and at the end of day, research questions and problem statements are just a reformulation of the same thing.
+
+However, you don't just state the problem, you phrase it as the thing that your research is setting out to solve. 
+
+### Example from SPARC
+
+<img width="719" height="89" alt="image" src="https://github.com/user-attachments/assets/f301056f-420b-4ddb-90d4-eb45a499071f" />
+
+Now you might say "This is not very specific, we still don't know how we are going to solve the problem". Correct! That's what the next part is there for.
+
+## Contributions
+After stating the problem statement, you have to show the reader what you are doing in this research to solve the problem, and that is what your contributions are. 
+
+To be exact, contributions are the novel insights, features, and findings that your research is contributing to the scientific community. But, due to the nature of research, they also end up being the things you are doing to solve the problem!
+
+I simply do that by providing a list of bullet points to make each contribution as clear as possible. If something is not novel or not helping in solving the problem directly, I don't list it.
+
+### Example from SPARC
+The example includes the problem statement again for context.
+
+<img width="716" height="233" alt="image" src="https://github.com/user-attachments/assets/54757283-bc8a-48fd-9e0c-3e29e23f0df2" />
+
+After seeing this example, you might ask "Are the contributions just describing the structure of the paper an all sections? I have seen that in many papers." and the answer is a clear "No". There is no need to describe or even mention all the sections, because
+1. In case of a thesis, there is a table of content that already covers the structure,
+2. In case of a paper, the structure is more or less always the same or very similar,
+3. Common sections, like Related Work or Conclusion, are not really contributions.
+
+If you have seen a paper that describes the WHOLE structure in the introduction of a paper, or even worse a thesis, it was simply a waste of space and time. Don't do it :) (If you look closer, I also skipping section 3, because I simply introduce the hardware used in that section)
 
 ## Badges for the introduction:
 - contains motivation

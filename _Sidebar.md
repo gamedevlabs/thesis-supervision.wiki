@@ -1,2 +1,4 @@
-- [Home2](home)
-# [Thesis Writing Guide 1](twg-1---abstract)
+# Thesis Writing Guide
+- START READING HERE
+- Abstract
+- Motivation

@@ -78,7 +78,7 @@ If you have seen a paper that describes the WHOLE structure in the introduction 
 
 ## Badges for the Introduction:
 - Contains Motivation
-  - Motivation utilizes a funnel structure
+  - Funnel structure is recognizable
 - Contains Problem Statement
 - Contains Contributions
 - Is at most 10% of the document

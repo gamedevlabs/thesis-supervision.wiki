@@ -1,0 +1,2 @@
+# Discussion
+Always necessary. Discusses your research with a critical eye. What went well, what went wrong? What are the strong parts and what are the weak parts? Are there ethical considerations or apparent flaws?

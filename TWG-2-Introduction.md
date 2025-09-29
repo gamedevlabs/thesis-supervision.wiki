@@ -3,7 +3,7 @@ Now unto the introduction. Just like the abstract, this section is mandatory for
 - **Hook (Optional)**: What makes the problem exciting?
 - **Motivation:** Why did you study the problem?
 - **Problem Statement:** What problem are you trying to solve?
-- **Contributions** How are you contributing to solving this problem?
+- **Contributions:** How are you contributing to solving this problem?
 
 If you read carefully, you might notice the two points motivation and problem statement are the same as the abstract, and you are right! They are similar, because the abstract summarizes your whole research, and these two points are very important in general. However, these points have a slightly different function in the introduction, which is described in the following.
 

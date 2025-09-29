@@ -8,8 +8,8 @@
 - [Related Work (Draft)](related-work)
 - [Future Work (Draft)](future-work)
 - [Conclusion (Draft)](conclusion)
-- [Additional Tips & Tricks](additional-tips-&-tricks)
+- [Additional Tips & Tricks (Draft)](additional-tips-&-tricks)
 
-# [Reference Guide](reference-guide)
+# [Reference Guide (Draft)](reference-guide)
 
 # [Final Presentation Guide](final-presentation-guide)

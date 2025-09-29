@@ -81,8 +81,7 @@ If you have seen a paper that describes the WHOLE structure in the introduction 
   - Funnel structure is recognizable
 - Contains Problem Statement
 - Contains Contributions
-- Is at most 10% of the document
-  - A typical length is around 1~2 pages
+- Is at most 10% of the document (a typical length is around 1~2 pages)
 
 ## Tips
 - If you are writing your final thesis, you can have a look at your proposal and update the Introduction from there!

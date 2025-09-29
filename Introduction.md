@@ -1,4 +1,3 @@
-# Introduction
 Now unto the introduction. Just like the abstract, this section is mandatory for every paper and thesis. There are a few approaches to structure the introduction, but I am going to teach you my favorite one, since it's easy to understand and straight to the point:
 - **Hook (Optional)**: What makes the problem exciting?
 - **Motivation:** Why did you study the problem?
@@ -7,7 +6,7 @@ Now unto the introduction. Just like the abstract, this section is mandatory for
 
 If you read carefully, you might notice the two points motivation and problem statement are the same as the abstract, and you are right! They are similar, because the abstract summarizes your whole research, and these two points are very important in general. However, these points have a slightly different function in the introduction, which is described in the following.
 
-## Hook (Optional)
+# Hook (Optional)
 Generally speaking, hooks are a story-telling technique to grab the consumer's attention, spark curiosity, and encourage them to keep reading, watching, listening, and so on. 
 With a hook, you are trying to create an emotional resonance to make the consumer care about the problem. 
 
@@ -15,7 +14,7 @@ This can apply even for research papers or presentations!
 Since we are creating awesome research papers that other researchers should read, we should also make them excited about reading what is coming next.
 However, you have to be a bit careful not to go overboard with it, because we are still in a rather formal setting.
 
-### Examples
+## Examples
 Hooks can take many forms, such as starting with action, asking a thought-provoking question, using a shocking statement, or a captivating quote. 
 
 Following up with the SPARC example:
@@ -27,7 +26,7 @@ I also like to come up with a situation that the reader is sure to have experien
 <img width="360" height="134" alt="image" src="https://github.com/user-attachments/assets/ae708f7b-dfd5-4000-ba5d-3144768966fe" />
 
 
-## Motivation
+# Motivation
 Compared to the abstract, where the motivation only consists of a few sentences, the motivation in the introduction should be 1~2 complete paragraphs. You start by describing the general research context together with relevant theoretical background and state of the art.
 Then, you want to create a funnel from the general context to the problem statement. You can do that by pointing out the relevance of your study and showcase some achievements of former studies. The motivation ends with a gap in knowledge that motivates your problem statement directly. 
 
@@ -35,7 +34,7 @@ Simply put: You start broad and get more specific with each sentence.
 
 This part of the introduction is also a good point for your first references to support your points. The stronger the references, the stronger you can support your motivation. (Check out the reference guide or ask me for more info on what makes a strong reference) (Still WIP)
 
-### Example from SPARC
+## Example from SPARC
 The example features the hook from earlier as blue. The broader research context starts green and slowly goes towards red as we get more specific and arrive at the problem.
 
 <img width="610" height="274" alt="image" src="https://github.com/user-attachments/assets/5a08fcd0-8312-4062-9c0a-b64d4542a450" />

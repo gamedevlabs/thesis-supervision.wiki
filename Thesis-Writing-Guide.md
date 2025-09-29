@@ -6,6 +6,12 @@ The order of the chapters presented here is also the order of the chapters in yo
 
 That being said, let's get started :)
 
-- Chapter 0 - About <-- You are here
-- [Chapter 1 - Abstract](abstract)
-- [Chapter 2 - Introduction](introduction)
+- About <-- You are here
+- [Abstract](abstract) <-- Read this next
+- [Introduction](introduction)
+- [Background (Draft)](background)
+- [Research Body (Draft)](research-body)
+- [Discussion (Draft)](discussion)
+- [Related Work (Draft)](related-work)
+- [Future Work (Draft)](future-work)
+- [Conclusion (Draft)](conclusion)

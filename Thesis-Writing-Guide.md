@@ -6,4 +6,6 @@ The order of the chapters presented here is also the order of the chapters in yo
 
 That being said, let's get started :)
 
-[Chapter 1 - Abstract](abstract)
+- Chapter 0 - About <-- You are here
+- [Chapter 1 - Abstract](abstract)
+- [Chapter 2 - Introduction](introduction)

@@ -31,3 +31,5 @@ My advice for the thesis is to use a structured abstract. It's easiest for you s
 - The length of the abstract is appropriate:
   - It contains all relevant information (not too short)
   - It does not contain any unnecessary information or does not go into too much detail (not too long)
+
+# Next chapter: [Introduction](introduction)

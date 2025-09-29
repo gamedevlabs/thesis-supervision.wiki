@@ -17,10 +17,11 @@ However, you have to be a bit careful not to go overboard with it, because we ar
 ## Examples
 Hooks can take many forms, such as starting with action, asking a thought-provoking question, using a shocking statement, or a captivating quote. 
 
-Following up with the SPARC example:
+### Example from SPARC:
 
 <img width="712" height="85" alt="image" src="https://github.com/user-attachments/assets/aacd50d1-3a59-4ed6-b187-f558de5a77ee" />
 
+### Example from my own research proposal:
 I also like to come up with a situation that the reader is sure to have experienced themselves at some point, instantly creating the emotional connection:
 
 <img width="360" height="134" alt="image" src="https://github.com/user-attachments/assets/ae708f7b-dfd5-4000-ba5d-3144768966fe" />

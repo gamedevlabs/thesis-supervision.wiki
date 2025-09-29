@@ -1,5 +1,5 @@
 Now unto the introduction. Just like the abstract, this section is mandatory for every paper and thesis. There are a few approaches to structure the introduction, but I am going to teach you my favorite one, since it's easy to understand and straight to the point:
-- **Hook (Optional)**: What makes the problem exciting?
+- **Hook (Optional)**: What makes the problem exciting for the reader?
 - **Motivation:** Why did you study the problem?
 - **Problem Statement:** What problem are you trying to solve?
 - **Contributions:** How are you contributing to solving this problem?

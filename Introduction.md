@@ -4,7 +4,7 @@ Now unto the introduction. Just like the abstract, this section is mandatory for
 - **Problem Statement:** What problem are you trying to solve?
 - **Contributions:** How are you contributing to solving this problem?
 
-If you read carefully, you might notice the two points motivation and problem statement are the same as the abstract, and you are right! They are similar, because the abstract summarizes your whole research, and these two points are very important in general. However, these points have a slightly different function in the introduction, which is described in the following.
+If you read carefully, you might notice the two points motivation and problem statement are the same as in the [Abstract](abstract), and you are right! They are similar, because the abstract summarizes your whole research, and these two points are very important in general. However, these points have a slightly different function in the introduction, which is described in the following.
 
 # Hook (Optional)
 Generally speaking, hooks are a story-telling technique to grab the consumer's attention, spark curiosity, and encourage them to keep reading, watching, listening, and so on. 
@@ -72,7 +72,7 @@ The example includes the problem statement again for context.
 After seeing this example, you might ask "Are the contributions just describing the structure of the paper an all sections? I have seen that in many papers." and the answer is a clear "No". There is no need to describe or even mention all the sections, because
 1. In case of a thesis, there is a table of content that already covers the structure,
 2. In case of a paper, the structure is more or less always the same or very similar,
-3. Common sections, like Related Work or Conclusion, are not really contributions.
+3. Common sections, like [Related Work](related-work) or [Conclusion](conclusion), are not really contributions.
 
 If you have seen a paper that describes the WHOLE structure in the introduction of a paper, or even worse a thesis, it was simply a waste of space and time. Don't do it :)
 
@@ -84,6 +84,6 @@ If you have seen a paper that describes the WHOLE structure in the introduction 
 - Is at most 10% of the document (a typical length is around 1~2 pages)
 
 # Tips
-- If you are writing your final thesis, you can have a look at your proposal and update the Introduction from there!
+- If you are writing your final thesis, you can have a look at your proposal and update the introduction from there!
 
-# Next Chapter: [Background](background)
+# Next Chapter: [Background (Draft)](background)

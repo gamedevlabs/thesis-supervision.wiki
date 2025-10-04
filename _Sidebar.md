@@ -2,7 +2,7 @@
 - [START READING HERE](thesis-writing-guide)
 - [Abstract](abstract)
 - [Introduction](introduction)
-- [Background (Draft)](background)
+- [Background](background)
 - [Research Body (Draft)](research-body)
 - [Discussion (Draft)](discussion)
 - [Related Work (Draft)](related-work)

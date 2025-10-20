@@ -64,7 +64,7 @@ To be exact, contributions are the novel insights, features, and findings that y
 
 I simply do that by providing a list of bullet points to make each contribution as clear as possible. If something is not novel or not helping in solving the problem directly, I don't list it.
 
-## Example from SPARC
+## Example from [SPARC](https://arxiv.org/pdf/2509.24730)
 The example includes the problem statement again for context.
 
 <img width="716" height="233" alt="image" src="https://github.com/user-attachments/assets/54757283-bc8a-48fd-9e0c-3e29e23f0df2" />
@@ -86,4 +86,4 @@ If you have seen a paper that describes the WHOLE structure in the introduction 
 # Tips
 - If you are writing your final thesis, you can have a look at your proposal and update the introduction from there!
 
-# Next Chapter: [Background (Draft)](background)
+# Next Chapter: [Background](background)

@@ -35,7 +35,7 @@ Simply put: You start broad and get more specific with each sentence.
 
 This part of the introduction is also a good point for your first references to support your points. The stronger the references, the stronger you can support your motivation. (Check out the reference guide or ask me for more info on what makes a strong reference) (Still WIP)
 
-## Example from SPARC
+## Example from [SPARC](https://arxiv.org/pdf/2509.24730)
 The example features the hook from earlier as blue. The broader research context starts green and slowly goes towards red as we get more specific and arrive at the problem.
 
 <img width="610" height="274" alt="image" src="https://github.com/user-attachments/assets/5a08fcd0-8312-4062-9c0a-b64d4542a450" />
@@ -51,7 +51,7 @@ For computer science heavy topics, I prefer a problem statement, since the "gap 
 
 However, you don't just state the problem, you phrase it as the thing that your research is setting out to solve. 
 
-## Example from SPARC
+## Example from [SPARC](https://arxiv.org/pdf/2509.24730)
 
 <img width="719" height="89" alt="image" src="https://github.com/user-attachments/assets/f301056f-420b-4ddb-90d4-eb45a499071f" />
 
